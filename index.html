@@ -1,0 +1,90 @@
+
+ <!--
+
+Student Name: Bryan Sevilla
+Assignment Name:index for Lab 5b:Audio and Video (lab5 b)
+Date: 10/22/25
+
+--> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Java Scrpt Video</title>
+
+<link rel="stylesheet" type="text/css" href="css/style.css" >
+
+</head>
+<body>
+
+ <div class="video-wrapper">
+    <video id="myVideo"> 
+    
+    <source src="assets/leverage-a-synergy(1).mp4" type="Video/mp4" >
+    <!--My captions is not working-->
+ <track kind="captions"  src="captions/synergy.vtt" srclang="en" label="English" >
+
+
+</video>
+</div>
+
+<ul class="my-controls">
+        <li onclick="playVideo()">Play</li>
+        <li onclick="pauseVideo()">Pause</li>
+        <li onclick="muteVideo()">Mute</li>
+        <li onclick="unmuteVideo()">Unmute</li>
+        <li onclick="fastforwardVideo()">fastforward</li>
+        <li>slow</li>
+
+        
+    </ul>
+
+
+</body>
+</html>
+
+<script>
+      
+var my=document.getElementById("myVideo");
+
+
+    function playVideo(){
+        my.play();        
+    }
+
+    function pauseVideo(){
+        my.pause();
+    }
+
+    function muteVideo(){
+        my.muted=true;
+    }
+
+    function unmuteVideo(){
+        my.muted=false;
+    }
+
+    function fastforwardVideo(){
+        my.fastforward= skipTime = 10;
+
+    }
+
+const video = document.getElementById('myVideo');
+const fastForward = document.getElementById('fastforward');
+const skipTime = 10; // Number of seconds to skip
+
+fastforward.addEventListener('click', () => {
+  // Add the skipTime to the video's current playback time
+  video.currentTime += skipTime;
+});
+const fast = document.getElementById("fast");
+
+fast.addEventListener("click", (e) => {
+    player.setPlaybackRate(2);
+});
+function onPlayerReady(event) {
+    console.log("playerReady");
+}
+
+
+</script>
